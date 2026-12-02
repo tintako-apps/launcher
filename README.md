@@ -9,6 +9,8 @@ A calm, fully offline home screen made for E Ink devices: a clock, your apps, an
 ## What it can do
 - One page: the clock and your first 3 or 4 apps. Swipe up for the others, a page at a time
 - Your own order, always without gaps: move an app and the others make room
+- Calm icons: one set of black drawings on white tiles; other apps keep their own icon, in black and white
+- An optional dock: the first row in a bar at the bottom, without names
 - Clock, date and weather, each on its own switch; three styles, three sizes, left, centre or right
 - Wallpapers: built-in ones, or your own pictures from one folder, newest first, turned into 16 greys
 - White or clear background behind the clock and the names
